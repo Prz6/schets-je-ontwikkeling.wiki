@@ -6,5 +6,8 @@
 
 ![praatplaat schets 3](https://github.com/Prz6/schets-je-ontwikkeling/assets/144006618/3a70034a-4c71-41b5-8f64-5ea36f26a546)
 
-dit zijn mijn schetsen die ik heb gemaakt, en hier heb ik een final ontwerp uitgekozen en heb die verderuitgewerkt.
+
+dit zijn mijn schetsen die ik heb gemaakt, en hier heb ik een final ontwerp uitgekozen en heb die verder uitgewerkt naar een praatplaat.
+
+
 
