@@ -1,11 +1,9 @@
-![praatplaat schets 1](https://github.com/Prz6/schets-je-ontwikkeling/assets/144006618/e34456df-d059-4988-947c-65503b9147da)
 
+![voorbeeld plaat 1](https://github.com/Prz6/schets-je-ontwikkeling/assets/144006618/6c80306b-5668-4e1a-afeb-7c0359918a91)
 
-![praatplaat schets 2](https://github.com/Prz6/schets-je-ontwikkeling/assets/144006618/c865e94c-c0a8-48aa-b098-ad41e4c1dca1)
+![voorbeeld plaat 2](https://github.com/Prz6/schets-je-ontwikkeling/assets/144006618/441454f6-a489-42d6-9daa-0a109db62051)
 
-
-![praatplaat schets 3](https://github.com/Prz6/schets-je-ontwikkeling/assets/144006618/3a70034a-4c71-41b5-8f64-5ea36f26a546)
-
+![voorbeeld plaat 3](https://github.com/Prz6/schets-je-ontwikkeling/assets/144006618/ecc12a08-105b-48eb-ada2-ef7671d5a58b)
 
 dit zijn mijn schetsen die ik heb gemaakt, en hier heb ik een final ontwerp uitgekozen en heb die verder uitgewerkt naar een praatplaat.
 
