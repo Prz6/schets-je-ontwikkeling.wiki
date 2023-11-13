@@ -16,3 +16,5 @@ Dit is mijn praatplaat, hierin laat ik zien wat ik allemaal doe op dit moment on
 3. obstakels waar ik tegenoploop.
 * mijn eigen motivatie en concentratie, gemotiveerd blijfen.
 * mijn baan op schiphol zorgt ervoor dat ik soms lesdagen mis omdat ik moet werken.
+
+dit is een beetje opsomming van wat er in me praatplaat staat en hoe het op dit moment gaat.
