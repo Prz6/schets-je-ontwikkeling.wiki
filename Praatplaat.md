@@ -6,11 +6,13 @@ Dit is mijn praatplaat, hierin laat ik zien wat ik allemaal doe op dit moment on
 1. dingen die ik al goed doe!
 * ik kan al werken met Html & CSS.
 * ik kan goede ontwerp keuzes maken.
+
 2 wat wil i.k verbeteren.
 * ik wil de komende tijden mijn Javascript,html en css verbeteren met de workshops en challenges die we krijgen.
 * Optijd beginnen met opdrachten en niet op het laatste moment :/.
 * werk en school beter combineren.
 * ik wil de basis van coderen uit me hoofd kunnen kennen.
+
 3. obstakels waar ik tegenoploop.
 * mijn eigen motivatie en concentratie, gemotiveerd blijfen.
 * mijn baan op schiphol zorgt ervoor dat ik soms lesdagen mis omdat ik moet werken.
